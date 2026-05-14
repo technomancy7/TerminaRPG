@@ -1,0 +1,29 @@
+{
+    "name": "Hero",
+    "sex": "female",
+    "race": "human",
+    "level": 1,
+    "xp": 209,
+    "inventory": {
+        "gold": 0,
+        "copper ore": 100,
+        "junk": 1,
+        "fish": 3
+    },
+    "skills": {
+        "mining": 1,
+        "woodcutting": 1,
+        "fishing": 1,
+        "cooking": 1,
+        "combat": 1,
+        "leadership": 5
+    },
+    "current_activity": null,
+    "finish_time": 0,
+    "hires_activities": [
+        {
+            "current_activity": "fishing",
+            "finish_time": 1778798782.8863637
+        }
+    ]
+}
